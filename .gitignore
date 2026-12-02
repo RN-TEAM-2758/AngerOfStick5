@@ -1,0 +1,7 @@
+build/
+dist/
+tools/
+# pastas só de consulta, não são usadas no build
+2_codigo_java_jadx/
+3_assets_do_jogo/
+4_bibliotecas_nativas_so/
